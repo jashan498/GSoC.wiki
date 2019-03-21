@@ -1,4 +1,4 @@
-This page summarises the work I've done during my GSoC project along with links to PRs in the order they were submitted. See my [blog](https://singhjashan.wordpress.com) for weekly posts following my progress during this summer.
+This page summarises the work I've done during my GSoC project along with links to PRs in the order they were submitted. See my [blog](https://jashan498.github.io/blog/) for weekly posts following my progress during this summer.
 
 ## About Me
 My name is **Jashanpreet Singh Sraw** and I have just completed my second year of Bachelor's in Computer Science and Engineering from Thapar Institute of Engineering and Technology.
